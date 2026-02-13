@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<testsuite failures="0" name="cucumber.runtime.formatter.JUnitFormatter" skipped="0" tests="4" time="37.52438">
+    <testcase classname="To verify the functionalities of the Adactin login Page" name="To check the vaild crendentials in logi Page" time="7.742252">
+        <system-out><![CDATA[Given User have to open the browser.........................................passed
+When User have to enter the url for Adactin login page......................passed
+When User have to enter the valid username and password.....................passed
+And User have to click the login button.....................................passed
+]]></system-out>
+    </testcase>
+    <testcase classname="To user navigates to Select Hotel page" name="Search hotel with valid details" time="2.919714">
+        <system-out><![CDATA[Given Search hotel with valid details.......................................passed
+And User selects Sydney from Location dropdown..............................passed
+When User selects Hotel Creek from Hotels dropdown..........................passed
+And User enters Check In Date...............................................passed
+And User enters Check Out Date..............................................passed
+And User selects Standard from Room Type dropdown...........................passed
+And User selects One from Number of Rooms...................................passed
+And User selects One from Adults per Room...................................passed
+And User selects None from Children per Room................................passed
+Then User clicks on Search button...........................................passed
+]]></system-out>
+    </testcase>
+    <testcase classname="Select Hotel functionality in Adactin application" name="Select a hotel and continue booking" time="0.71585">
+        <system-out><![CDATA[Given Select a hotel booking................................................passed
+And User clicks on Continue button..........................................passed
+]]></system-out>
+    </testcase>
+    <testcase classname="Select Hotel functionality in Adactin application" name="Successful hotel booking with valid details" time="26.146564">
+        <system-out><![CDATA[Given User enter details....................................................passed
+When User enters valid "Yamuna" and "Karunamoorthi" and "Chennai"...........passed
+When User enters Credit Card Number.........................................passed
+When User selects Credit Card Type..........................................passed
+When User selects Expiry Month..............................................passed
+When User selects Expiry Year...............................................passed
+When User enters CVV Number.................................................passed
+And User clicks on Book Now button..........................................passed
+And Hotel booking should be successful......................................passed
+And User click on my linerary...............................................passed
+]]></system-out>
+    </testcase>
+</testsuite>
